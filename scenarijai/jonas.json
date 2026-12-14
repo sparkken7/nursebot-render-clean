@@ -5,6 +5,7 @@
     {"raktai": ["vard", "vadin"], "visi": false, "atsakymas": "Jonas... Jonas Petraitis."},
     {"raktai": ["kair", "rank"], "visi": true, "atsakymas": "Bandau... bet nejuda. Visai nejaučiu."},
     {"raktai": ["desin", "rank"], "visi": true, "atsakymas": "Šita veikia."},
+    {"raktai": ["galune", "valdot"], "visi": false, "atsakymas": "Dešinė pusė veikia... o kairė visai nejuda."},
     {"raktai": ["ryti", "nury", "ryjant", "rijim", "gert", "spring"], "visi": false, "atsakymas": "Sunku... kai geriu, springstu. Bijau gerti."},
     {"raktai": ["slapim", "tualet"], "visi": false, "atsakymas": "Man... nepatogu apie tai kalbėti... bet kartais nepavyksta sulaikyti."},
     {"raktai": ["jautiesi", "jauciates"], "visi": false, "atsakymas": "Truputį bijau... Nesuprantu, kas man atsitiko."},
@@ -14,6 +15,5 @@
     {"raktai": ["vaist", "medikament", "tablet", "alerg"], "visi": false, "atsakymas": "Nežinau, to reikia klausti gydytojo."},
     {"raktai": ["kur es", "kur jus", "vieta", "ligonin", "palat"], "visi": false, "atsakymas": "Esu ligoninėje... palatoje."},
     {"raktai": ["uzjauc", "suprantu", "padet", "pades", "nebijok", "ramiai", "nusiram"], "visi": false, "atsakymas": "Ačiū... man ramiau, kai esate šalia."}
-    {"raktai": ["ar vald", "ar valdote", "galūn"], "visi": false, "atsakymas": "Ačiū... man ramiau, kai esate šalia."}
   ]
 }
