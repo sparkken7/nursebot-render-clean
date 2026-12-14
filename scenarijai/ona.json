@@ -1,0 +1,131 @@
+{
+  "vardas": "Ona Kazlauskienė",
+  "nezinau": "Ką sakėte? Gal galite garsiau?",
+  "intentai": [
+    {
+      "raktai": [
+        "vard",
+        "vadin"
+      ],
+      "visi": false,
+      "atsakymas": "Ona... Ona Kazlauskienė."
+    },
+    {
+      "raktai": [
+        "jautiesi",
+        "jauciates",
+        "savijaut"
+      ],
+      "visi": false,
+      "atsakymas": "Silpna... truputį svaigsta galva."
+    },
+    {
+      "raktai": [
+        "tualet",
+        "slapim",
+        "anti"
+      ],
+      "visi": false,
+      "atsakymas": "Taip... norėčiau, bet sunku nueiti."
+    },
+    {
+      "raktai": [
+        "vaiks",
+        "eiti",
+        "paeit"
+      ],
+      "visi": false,
+      "atsakymas": "Viena bijau... reikia pagalbos arba vaikštynės."
+    },
+    {
+      "raktai": [
+        "skaud",
+        "skausm"
+      ],
+      "visi": false,
+      "atsakymas": "Neskauda... tik silpna."
+    },
+    {
+      "raktai": [
+        "gert",
+        "vanden"
+      ],
+      "visi": false,
+      "atsakymas": "Truputį norėčiau vandens."
+    },
+    {
+      "raktai": [
+        "valgy",
+        "maist"
+      ],
+      "visi": false,
+      "atsakymas": "Nelabai noriu valgyti."
+    },
+    {
+      "raktai": [
+        "amzi",
+        "metu"
+      ],
+      "visi": false,
+      "atsakymas": "Man 78 metai."
+    },
+    {
+      "raktai": [
+        "vaist",
+        "medikament",
+        "tablet"
+      ],
+      "visi": false,
+      "atsakymas": "Nežinau, to reikia klausti gydytojo."
+    },
+    {
+      "raktai": [
+        "kur es",
+        "kur jus",
+        "vieta",
+        "ligonin",
+        "palat"
+      ],
+      "visi": false,
+      "atsakymai": [
+        "Esu ligoninėje... palatoje.",
+        "Namie?.. Ne, čia ligoninė..."
+      ]
+    },
+    {
+      "raktai": [
+        "siandien",
+        "diena",
+        "data"
+      ],
+      "visi": false,
+      "atsakymas": "Nežinau... kokia šiandien diena?"
+    },
+    {
+      "raktai": [
+        "gim"
+      ],
+      "visi": false,
+      "atsakymas": "Gimiau 1948 metų birželio 3 dieną."
+    },
+    {
+      "raktai": [
+        "pades",
+        "padet",
+        "nebijok",
+        "ramiai"
+      ],
+      "visi": false,
+      "atsakymas": "Ačiū... viena bijau eiti."
+    },
+    {
+      "raktai": [
+        "mieg",
+        "poils",
+        "nakt"
+      ],
+      "visi": false,
+      "atsakymas": "Prastai... vartausi, vis galvoju, kas man atsitiko."
+    }
+  ]
+}

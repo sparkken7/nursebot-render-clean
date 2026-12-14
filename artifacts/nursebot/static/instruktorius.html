@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nursebot — instruktorius</title><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"></head>
+<body data-role="instruktorius">
+<header><div class="brand"><img src="logo.svg" alt="">Nursebot <span style="font-size:1rem;color:var(--muted)">instruktorius</span></div><nav><a href="/">Studento langas</a></nav></header>
+<main>
+  <section class="card">
+    <h1>Stebėjimas</h1>
+    <p class="lead">Gyvas pokalbių srautas ir aktyvus scenarijus.</p>
+    <p class="status">Dabartinis režimas: <strong id="mode">Tikrinama…</strong></p>
+    <div id="setup" class="notice warn hidden"></div>
+    <form id="tokenForm" class="token">
+      <input id="token" type="password" autocomplete="off" placeholder="Prieigos kodas" aria-label="Prieigos kodas" required>
+      <button type="submit">Prisijungti</button>
+    </form>
+  </section>
+  <div id="notice" class="notice hidden" role="status"></div>
+  <section class="card toolbar">
+    <div class="status"><span id="dot" class="dot"></span><span id="statusText">Neprisijungta</span></div>
+    <div class="row" style="flex:1;max-width:420px;align-items:center">
+      <label for="scenarioSelect" class="status">Scenarijus</label>
+      <select id="scenarioSelect" disabled><option>—</option></select>
+      <button id="reconnect" class="ghost hidden" type="button">Jungtis iš naujo</button>
+    </div>
+  </section>
+  <section class="card" style="padding:0">
+    <div id="log" class="log" aria-live="polite"><div class="empty" id="empty">Laukiama gyvų įvykių…</div></div>
+  </section>
+  <section class="card" aria-labelledby="unmatchedTitle">
+    <div class="toolbar">
+      <h2 id="unmatchedTitle">Neatpažinti klausimai</h2>
+      <button id="downloadQuestions" class="ghost" type="button" disabled>Parsisiųsti neatpažintus klausimus</button>
+    </div>
+    <p class="status">Rodoma iki 100 dažniausių aktyvaus scenarijaus klausimų. Atsakymai ir klausimai saugomi duomenų bazėje.</p>
+    <div id="unmatchedList"><p>Prisijunkite, kad matytumėte klausimus.</p></div>
+    <form id="answerForm" class="answer-form hidden">
+      <h3>Pridėti atsakymą</h3>
+      <p id="answerContext"></p>
+      <label for="keywords">Raktažodžiai (be diakritinių ženklų, atskirti kableliais)</label>
+      <input id="keywords" maxlength="200" required autocomplete="off" placeholder="pvz., mieg, poils">
+      <label for="patientAnswer">Paciento atsakymas</label>
+      <textarea id="patientAnswer" maxlength="200" rows="3" required></textarea>
+      <p class="status">Iki 200 simbolių kiekviename lauke. Pakanka vieno atitinkančio raktažodžio.</p>
+      <p id="answerStatus" role="status"></p>
+      <div class="row">
+        <button id="saveAnswer" type="submit">Išsaugoti</button>
+        <button id="cancelAnswer" class="ghost" type="button">Atšaukti</button>
+      </div>
+    </form>
+  </section>
+</main>
+<footer>Tik mokymo simuliacija. Ne tikriems pacientams.</footer>
+<script src="app.js"></script></body></html>

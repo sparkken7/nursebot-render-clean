@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nursebot — studentas</title><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"></head>
+<body data-role="studentas">
+<header><div class="brand"><img src="logo.svg" alt="">Nursebot</div><nav><a href="/instruktorius">Instruktoriaus langas</a></nav></header>
+<main>
+  <section class="card">
+    <h1>Pokalbis su pacientu</h1>
+    <p class="lead">Kalbėkite ramiai, kaip palatoje. Pacientas atsakys balsu.</p>
+    <div id="setup" class="notice warn hidden"></div>
+    <form id="tokenForm" class="token">
+      <input id="token" type="password" autocomplete="off" placeholder="Prieigos kodas" aria-label="Prieigos kodas" required>
+      <button type="submit">Prisijungti</button>
+    </form>
+  </section>
+  <div id="notice" class="notice hidden" role="status"></div>
+  <section class="card" style="padding:0">
+    <div class="toolbar" style="padding:14px 16px;border-bottom:1px solid var(--line)">
+      <div class="status"><span id="dot" class="dot"></span><span id="statusText">Neprisijungta</span></div>
+      <div class="row"><span id="scenario" class="status"></span><button id="reconnect" class="ghost hidden" type="button">Jungtis iš naujo</button></div>
+    </div>
+    <div id="log" class="log" aria-live="polite"><div class="empty" id="empty">Pokalbis dar neprasidėjo.</div></div>
+  </section>
+  <button id="talk" class="talk" type="button" disabled>🎤 Kalbėti</button>
+  <form id="sendForm" class="row">
+    <input id="text" placeholder="Arba įrašykite tekstą…" aria-label="Žinutė" autocomplete="off" maxlength="4000">
+    <button id="send" type="submit" disabled>Siųsti</button>
+  </form>
+  <div id="ttsInfo" class="notice warn hidden"></div>
+</main>
+<footer>Tik mokymo simuliacija. Ne tikriems pacientams.<br>Neatpažinti klausimai saugomi mokymo tikslais. Nerašykite asmens duomenų.</footer>
+<script src="app.js"></script></body></html>

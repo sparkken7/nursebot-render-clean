@@ -1,0 +1,198 @@
+    "vard",
+        "pavard",
+        "vadin"
+      ],
+      "visi": false,
+      "atsakymas": "Aldona Jankauskienė."
+    },
+    {
+      "raktai": [
+        "amzi",
+        "kiek metu",
+        "gimimo dat"
+      ],
+      "visi": false,
+      "atsakymas": "Neprisimenu, kiek man metų."
+    },
+    {
+      "raktai": [
+        "kur es",
+        "kur jus",
+        "vieta",
+        "palat"
+      ],
+      "visi": false,
+      "atsakymas": "Nežinau. Čia ne mano namai."
+    },
+    {
+      "raktai": [
+        "kokia dien",
+        "data",
+        "kokie met",
+        "siandien dien"
+      ],
+      "visi": false,
+      "atsakymas": "Gal sekmadienis? Neprisimenu."
+    },
+    {
+      "raktai": [
+        "kodel cia",
+        "kas atsitiko"
+      ],
+      "visi": false,
+      "atsakymas": "Man niekas nieko nepasakė."
+    },
+    {
+      "raktai": [
+        "mama",
+        "motina"
+      ],
+      "visi": false,
+      "atsakymas": "Ji turėjo ateiti manęs pasiimti."
+    },
+    {
+      "raktai": [
+        "skaud",
+        "skausm"
+      ],
+      "visi": false,
+      "atsakymas": "Kelius truputį maudžia."
+    },
+    {
+      "raktai": [
+        "valg",
+        "maist",
+        "alk"
+      ],
+      "visi": false,
+      "atsakymas": "O aš šiandien jau valgiau?"
+    },
+    {
+      "raktai": [
+        "gert",
+        "vand",
+        "trosk"
+      ],
+      "visi": false,
+      "atsakymas": "Taip, mielai."
+    },
+    {
+      "raktai": [
+        "tualet",
+        "slap"
+      ],
+      "visi": false,
+      "atsakymas": "O kur čia tualetas?"
+    },
+    {
+      "raktai": [
+        "bij",
+        "nerim",
+        "namo"
+      ],
+      "visi": false,
+      "atsakymas": "Noriu namo. Čia nieko nepažįstu."
+    },
+    {
+      "raktai": [
+        "saugi",
+        "ramiai",
+        "salia"
+      ],
+      "visi": false,
+      "atsakymas": "Tikrai? O jūs pabūsite su manimi?"
+    },
+    {
+      "raktai": [
+        "paliest",
+        "palies",
+        "leidim"
+      ],
+      "visi": false,
+      "atsakymas": "O ką jūs darysite?"
+    },
+    {
+      "raktai": [
+        "seim",
+        "dukra",
+        "vaik"
+      ],
+      "visi": false,
+      "atsakymas": "Mano dukra labai gera. Tik seniai ją mačiau."
+    },
+    {
+      "raktai": [
+        "daikt",
+        "rankin"
+      ],
+      "visi": false,
+      "atsakymas": "Negaliu rasti savo rankinės."
+    },
+    {
+      "raktai": [
+        "praus",
+        "higien"
+      ],
+      "visi": false,
+      "atsakymas": "O jūs man padėsite?"
+    },
+    {
+      "raktai": [
+        "vaist",
+        "tablet"
+      ],
+      "visi": false,
+      "atsakymas": "Neprisimenu, ar šiandien jau gėriau."
+    },
+    {
+      "raktai": [
+        "alerg"
+      ],
+      "visi": false,
+      "atsakymas": "Neprisimenu, vaikeli."
+    },
+    {
+      "raktai": [
+        "mieg",
+        "nakt"
+      ],
+      "visi": false,
+      "atsakymas": "Vis prabundu, nes nežinau, kur esu."
+    },
+    {
+      "raktai": [
+        "padet",
+        "pades"
+      ],
+      "visi": false,
+      "atsakymas": "Padėkite man surasti mano daiktus."
+    },
+    {
+      "raktai": [
+        "jauties",
+        "jauciat",
+        "savijaut"
+      ],
+      "visi": false,
+      "atsakymas": "Kažkaip neramu. O jūs kas?"
+    },
+    {
+      "raktai": [
+        "laba dien",
+        "sveiki",
+        "labas"
+      ],
+      "visi": false,
+      "atsakymas": "Laba diena."
+    },
+    {
+      "raktai": [
+        "viso gero",
+        "atsisveikin",
+        "iki pasimatymo"
+      ],
+      "visi": false,
+      "atsakymas": "Iki pasimatymo."
+    }
+  ]
+}
